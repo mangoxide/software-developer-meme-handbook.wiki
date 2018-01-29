@@ -1,3 +1,3 @@
-Time for some more technical debt...
+Technical debt is a myth.
 
-![technical debt](https://goo.gl/images/tpchDZ)
+![Technical Debt](https://memegenerator.net/img/instances/400x/64761621/look-at-all-this-technical-debt.jpg)
