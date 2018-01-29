@@ -1,1 +1,1 @@
-![Tech debt](https://www.google.ca/url?sa=i&rct=j&q=&esrc=s&source=images&cd=&cad=rja&uact=8&ved=0ahUKEwiT6r7-gP7YAhUT72MKHU7LBY8QjRwIBw&url=https%3A%2F%2Fmemegenerator.net%2Finstance%2F64761621&psig=AOvVaw3eKuJjn6cvnhVJU769_5dx&ust=1517343989458526)
+![technical debt](https://goo.gl/images/tpchDZ)
