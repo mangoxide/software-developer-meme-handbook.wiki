@@ -1,3 +1,3 @@
-Perfect code looks like this:
+Delish!
 
 ![PFC](http://images.tastespotting.com/uploads/thumbnail/16555.jpg)
